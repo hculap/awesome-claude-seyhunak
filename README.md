@@ -90,7 +90,7 @@ A completion certificate is not a certification. See [Certification Program](#-c
 
 Model IDs are **complete as written** — never append a date suffix to an alias. Prices are Anthropic first-party rates; Bedrock and Vertex are partner-operated with separate pricing.
 
-📄 [Models overview](https://platform.claude.com/docs/en/about-claude/models/overview) · [Pricing](https://platform.claude.com/docs/en/pricing) · [Migration guide](https://platform.claude.com/docs/en/about-claude/models/migration-guide)
+📄 [Models overview](https://platform.claude.com/docs/en/about-claude/models/overview) · [Pricing](https://platform.claude.com/docs/en/about-claude/pricing) · [Migration guide](https://platform.claude.com/docs/en/about-claude/models/migration-guide)
 
 ### Choosing a Model
 
@@ -535,7 +535,7 @@ client.beta.messages.create(
 
 Pre-built Anthropic skills: `pptx`, `xlsx`, `docx`, `pdf`. Max 20 skills per agent (prebuilt + custom combined). Generated files come back as file IDs — download via the Files API.
 
-📄 [Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/skills) · [Skills cookbook](https://github.com/anthropics/skills) 🔓
+📄 [Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) · [Skills cookbook](https://github.com/anthropics/skills) 🔓
 
 **[⬆ back to top](#-table-of-contents)**
 
@@ -631,7 +631,7 @@ If a model is overtriggering, the fix is almost always to **soften** the languag
 | Measured code-review recall drops | 4.7+ | Remove "only high-severity" filters; report everything with confidence + severity, filter downstream |
 | Default cream/serif design house style | Opus 4.7 | Specify a concrete palette, or have it propose 4 directions first |
 
-📄 [Prompt engineering overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) · [Prompt library](https://platform.claude.com/prompt-library) · [Anthropic Cookbook](https://github.com/anthropics/anthropic-cookbook) 🔓
+📄 [Prompt engineering overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) · [Prompt library](https://docs.claude.com/en/prompt-library/library) · [Anthropic Cookbook](https://github.com/anthropics/anthropic-cookbook) 🔓
 
 **[⬆ back to top](#-table-of-contents)**
 

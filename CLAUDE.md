@@ -23,6 +23,7 @@ There is no local toolchain. The only automated check is link validation, which 
 lychee --no-progress --max-retries 3 --timeout 20 \
   --accept 200,206,301,302,303,307,308,999 \
   --exclude 'star-history\.com' --exclude 'img\.shields\.io' \
+  --exclude 'github\.com/.+/(stargazers|watchers)$' \
   './**/*.md'
 
 # Check a single file

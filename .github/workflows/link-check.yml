@@ -33,6 +33,7 @@ jobs:
             --accept 200,206,301,302,303,307,308,999
             --exclude 'star-history\.com'
             --exclude 'img\.shields\.io'
+            --exclude 'github\.com/.+/(stargazers|watchers)$'
             './**/*.md'
           fail: true
           output: lychee-report.md
