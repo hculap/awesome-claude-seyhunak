@@ -31,7 +31,6 @@ jobs:
             --retry-wait-time 5
             --timeout 20
             --accept 200,206,301,302,303,307,308,999
-            --exclude-mail
             --exclude 'star-history\.com'
             --exclude 'img\.shields\.io'
             './**/*.md'
